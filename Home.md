@@ -4,6 +4,7 @@ We will update this wiki with the initial documentation as the project progresse
 
 ##Current Features
 - NOTE: This is currently pre-alpha, we will update the documentation as the server becomes more stable and capable.
+
 Feature  | Status
 ------------- | -------------
 Config  | Beta
